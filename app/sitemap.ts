@@ -1,0 +1,3 @@
+import type { MetadataRoute } from "next";
+const routes = ["", "/about", "/leadership", "/quality", "/solutions", "/care", "/pharma", "/technology", "/government", "/impact", "/contact", "/um", "/um/members", "/um/providers", "/um/clients", "/um/criteria", "/um/appeals", "/um/reports", "/accreditation", "/language-assistance", "/report-a-concern", "/resources", "/privacy", "/nondiscrimination", "/accessibility", "/terms"];
+export default function sitemap(): MetadataRoute.Sitemap { const base = "https://freedom-health-club.rohitanand7357.chatgpt.site"; return routes.map((route) => ({ url: `${base}${route}`, changeFrequency: route === "" ? "weekly" : "monthly", priority: route === "" ? 1 : .7 })); }

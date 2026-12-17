@@ -1,0 +1,15 @@
+import type { Metadata } from "next";
+import { Activity, HandHeart, HeartPulse, Home, Pill, Users } from "lucide-react";
+import { CTASection, ProcessSteps, SectionHeading, ServiceCard } from "../components/ContentBlocks";
+import { PageHero } from "../components/PageHero";
+import { PageLayout } from "../components/PageLayout";
+export const metadata: Metadata = { title: "Care Services", description: "Plain-language information for families exploring community, home-based, coordination, medication, rehabilitation, and wellness support.", alternates: { canonical: "/care" } };
+
+export default function CarePage() {
+  return <PageLayout>
+    <PageHero eyebrow="Care Services" title="Understand your care options and the next step." intro="Freedom gives individuals and families a plain-language starting point for questions about community support, home-based care, coordination, medication, rehabilitation, and wellness." image="/caregiver-senior.jpg" imageAlt="A care professional speaking warmly with an older adult" variant="photo" actionLabel="Ask about care support" />
+    <section className="section" id="services"><div className="container"><SectionHeading eyebrow="Care areas" title="Questions you can bring to Freedom." /><div className="service-grid service-grid--3"><ServiceCard number="01" icon={Users} title="Community support" text="Questions about structured daytime, social, or community-based support." /><ServiceCard number="02" icon={Home} title="Home-based support" text="Information and coordination for appropriate support in the home." /><ServiceCard number="03" icon={HandHeart} title="Care coordination" text="Help connecting needs, services, providers, and family communication." /><ServiceCard number="04" icon={Pill} title="Medication support" text="Questions about medication education, coordination, and pharmacy workflows." /><ServiceCard number="05" icon={Activity} title="Rehabilitation support" text="Coordination with appropriate rehabilitation professionals and services." /><ServiceCard number="06" icon={HeartPulse} title="Wellness support" text="Programs and resources related to prevention and daily wellbeing." /></div></div></section>
+    <section className="section section--soft" id="next"><div className="container"><SectionHeading eyebrow="What happens next" title="A simple, respectful inquiry process." /><ProcessSteps steps={[{ title: "Describe what you need", text: "Share the kind of help you are seeking and where it is needed—without sending private medical records." }, { title: "Review the available route", text: "The team considers service type, location, eligibility questions, availability, and responsible provider." }, { title: "Confirm the next action", text: "You receive the most appropriate next step based on the information and available scope." }]} /></div></section>
+    <CTASection title="Ask about care support." text="Tell us what kind of help you are looking for and where it is needed." label="Request care information" />
+  </PageLayout>;
+}

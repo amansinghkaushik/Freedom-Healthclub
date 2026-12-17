@@ -1,0 +1,6 @@
+import type { Metadata } from "next";
+import { InformationPage } from "../components/InformationPage";
+
+export const metadata: Metadata = { title: "Accessibility", alternates: { canonical: "/accessibility" } };
+export default function AccessibilityPage() { return <InformationPage eyebrow="Access for everyone" title="Accessibility statement" intro="Freedom Health Club Corp aims to make this website usable by people with disabilities."><h2>Our approach</h2><p>We design toward WCAG 2.1 Level AA, including keyboard access, visible focus, readable contrast, meaningful labels, and text alternatives. This is a commitment to improvement, not a claim that every page or future document has passed a formal audit.</p><h2>Need help or another format?</h2><p>Call (502) 377-6786 or TTY 711 to ask for large print, audio, an accessible electronic document, or help using a page. Please tell us the page and the problem. Do not include medical records in the public contact form.</p><h2>Current review status</h2><p>A full manual accessibility audit date and dedicated accessibility email have not yet been supplied. We will add known limitations and the latest audit date after review.</p></InformationPage>; }
+
